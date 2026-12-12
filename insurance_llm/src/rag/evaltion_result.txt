@@ -1,0 +1,4 @@
+FINAL EVALUATION
+Questions evaluated: 18
+Average Recall@5: 0.833
+MRR: 0.817
