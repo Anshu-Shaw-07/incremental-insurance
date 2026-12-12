@@ -3,4 +3,4 @@ insurance_llm/__pycache__
 insurance_llm/storage
 insurance_llm/.pytest_cache
 insurance_llm/.env
-insurance_llm/data
+# insurance_llm/data
